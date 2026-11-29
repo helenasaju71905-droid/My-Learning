@@ -37,5 +37,5 @@ _Updated weekly (Sundays 11:00 IST). Full history in [the scoreboard](docs/track
 
 | Learner | Phase | Latest week | Score | Status |
 |---|---|---|---|---|
-| Helena | 0 · Setup | 2026-08-30 | 20% | 🔴 intervene — no personal commits yet; onboarding check-in needed |
-| Thomas | 0 · Setup | 2026-08-30 | 48% | 🔴 intervene — program infra done; Phase 1 daily exercises must begin now |
+| Helena | 1 · Foundations | 2026-11-29 | 12% | 🔴 intervene — zero foundations commits in 13 wks; Claude cert achieved on side branch but TS/Linux exercises not started |
+| Thomas | 1 · Foundations | 2026-11-29 | 20% | 🔴 intervene — last commit Sep 6 (Python LeetCode, off-track); no TS roadmap or Linux drills started |
