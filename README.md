@@ -37,5 +37,5 @@ _Updated weekly (Sundays 11:00 IST). Full history in [the scoreboard](docs/track
 
 | Learner | Phase | Latest week | Score | Status |
 |---|---|---|---|---|
-| Helena | 1 · Foundations | 2026-11-29 | 12% | 🔴 intervene — zero foundations commits in 13 wks; Claude cert achieved on side branch but TS/Linux exercises not started |
-| Thomas | 1 · Foundations | 2026-11-29 | 20% | 🔴 intervene — last commit Sep 6 (Python LeetCode, off-track); no TS roadmap or Linux drills started |
+| Helena | 1 · Foundations | 2026-12-06 | 12% | 🔴 intervene — zero foundations commits in 15 wks; no TS or Linux exercises ever committed; must make first TS commit before next eval |
+| Thomas | 1 · Foundations | 2026-12-06 | 12% | 🔴 intervene — 3 months stale since Sep 6 Python LeetCode; no TS or Linux drills; single TS roadmap commit required before next eval |
